@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[co]
+
+# Model checkpoints produced at training time
+Final_Assignment/Final_Assignment/checkpoint/*.pth
+Final_Assignment/Final_Assignment/checkpoint/*.pt
+
+# Python envs
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS junk
+.DS_Store
+Thumbs.db
